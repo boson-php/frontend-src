@@ -47,7 +47,7 @@ jobs:
 
     steps:
       - name: 📥 Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: 🛸 Setup Bindings
         uses: ./.github/actions/setup
@@ -64,7 +64,7 @@ jobs:
             -Dsaucer_bindings_inline_modules="desktop;loop;boson"
 
       - name: 📦 Upload Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: "MinSizeRel-${{ matrix.backend }}"
           path: bin 
