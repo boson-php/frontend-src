@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.21)
-project(saucer-bindings LANGUAGES CXX VERSION 8.0.4)
+project(saucer-bindings LANGUAGES CXX VERSION 8.0.5)
 
 # +-------------------------------------------------------------------------------------------------------+
 # | Library switches                                                                                      |
@@ -153,4 +153,3 @@ include("cmake/module.cmake")
 foreach(module IN LISTS saucer_bindings_modules)
   add_subdirectory("modules/${module}")
 endforeach()
-

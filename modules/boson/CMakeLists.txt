@@ -27,7 +27,7 @@ if (saucer_backend STREQUAL "Default")
     saucer_message(STATUS "Backend is 'Default', using ${saucer_backend}")
 endif()
 
-add_compile_definitions(BOSON_VERSION=0.6.0)
+add_compile_definitions(BOSON_VERSION=0.6.1)
 add_compile_definitions(SAUCER_BACKEND=${saucer_backend})
 
 target_sources(${MODULE_NAME} PRIVATE
